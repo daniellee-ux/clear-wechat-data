@@ -7,8 +7,19 @@ An open Agent Skill for locating, measuring, and safely clearing local WeChat fo
 - Finds WeChat 4.x account data under the macOS app container.
 - Explains where sent and received documents, images, videos, caches, and temporary data are stored.
 - Measures storage use, including a Finder-based fallback when macOS privacy controls block command-line access.
+- Works with UI automation, terminal-only access, or guided manual Finder steps.
 - Cleans only the scope approved by the user.
 - Protects chat databases, account configuration, and unrelated Trash items by default.
+
+## No Computer Use required
+
+Computer Use is optional. The skill selects the safest available mode:
+
+- **UI-assisted:** operates and verifies Finder or WeChat through an available UI capability.
+- **Terminal-only:** measures files, quits WeChat normally, and isolates approved items in a dedicated Trash staging directory using shell access.
+- **Guided manual:** gives exact Finder steps when both UI automation and protected filesystem access are unavailable.
+
+If macOS privacy controls prevent independent access, the skill labels results as user-reported and refuses to claim that cleanup or permanent deletion was verified. It never treats a partial permission-blocked size result as complete.
 
 ## Install once, use across coding agents
 
