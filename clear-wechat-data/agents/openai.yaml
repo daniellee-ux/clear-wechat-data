@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clear WeChat Data"
+  short_description: "Find and safely clear WeChat local files"
+  default_prompt: "Use $clear-wechat-data to find, measure, and safely clear WeChat local attachments and caches."
